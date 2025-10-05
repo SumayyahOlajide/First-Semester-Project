@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Main Stopwatch Container -->
+    <div class="stopwatch-container">
+        <h1>⏱️ Stopwatch</h1>
+        
+        <!-- Timer Display Area -->
+        <div class="timer-display">
+            <span id="display">00:00:00</span>
+            <span class="milliseconds" id="milliseconds">.000</span>
+        </div>
+
+        <!-- Control Buttons -->
+        <div class="controls">
+            <button id="startBtn">Start</button>
+            <button id="stopBtn">Stop</button>
+            <button id="resetBtn">Reset</button>
+            <button id="lapBtn">Lap</button>
+        </div>
+
+        <!-- Lap Times Display -->
+        <div class="lap-times">
+            <h3 id="lapTitle" style="display: none;">Lap Times</h3>
+            <div id="lapList"></div>
+        </div>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

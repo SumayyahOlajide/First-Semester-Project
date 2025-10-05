@@ -1,0 +1,212 @@
+/* General Reset and Body Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Container using Flexbox */
+.stopwatch-container {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 30px;
+    padding: 50px 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    backdrop-filter: blur(10px);
+}
+
+/* Title Styling */
+h1 {
+    color: #1e3c72;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Digital Clock Display */
+.timer-display {
+    background: linear-gradient(135deg, #1e3c72, #2563eb);
+    color: #fff;
+    font-size: 4em;
+    font-weight: bold;
+    padding: 30px 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', monospace;
+    box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.3);
+    letter-spacing: 0.1em;
+}
+
+/* Milliseconds Display */
+.milliseconds {
+    font-size: 0.6em;
+    color: #93c5fd;
+}
+
+/* Button Container using Flexbox */
+.controls {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+/* Button Styling */
+button {
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Start Button */
+#startBtn {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+}
+
+#startBtn:hover {
+    background: linear-gradient(135deg, #059669, #047857);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+/* Stop Button */
+#stopBtn {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: white;
+}
+
+#stopBtn:hover {
+    background: linear-gradient(135deg, #d97706, #b45309);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+}
+
+/* Reset Button */
+#resetBtn {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+}
+
+#resetBtn:hover {
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.4);
+}
+
+/* Lap Button */
+#lapBtn {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: white;
+}
+
+#lapBtn:hover {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+}
+
+/* Disabled Button State */
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+/* Lap Times Section */
+.lap-times {
+    margin-top: 30px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.lap-times h3 {
+    color: #1e3c72;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+.lap-item {
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+    padding: 12px 20px;
+    margin: 8px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Courier New', monospace;
+    color: #1e3c72;
+    font-weight: 600;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Scrollbar Styling */
+.lap-times::-webkit-scrollbar {
+    width: 8px;
+}
+
+.lap-times::-webkit-scrollbar-track {
+    background: #e0e7ff;
+    border-radius: 10px;
+}
+
+.lap-times::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 10px;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+    .stopwatch-container {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    .timer-display {
+        font-size: 2.5em;
+        padding: 20px 10px;
+    }
+
+    button {
+        padding: 12px 20px;
+        font-size: 0.9em;
+    }
+
+    .controls {
+        gap: 10px;
+    }
+}
